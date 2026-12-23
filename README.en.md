@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.12** (64-bit Windows desktop)
+- Version: **V1.6.13** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,19 +17,33 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.12.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.12.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.13.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.13.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.12.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.13.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
 
+---
+
+
+## 1b. New in V1.6.13
+
+| Feature | What it does | Where |
+| --- | --- | --- |
+| **Auto update** | Reads the newest tag from Gitee, then GitHub; downloads the installer, verifies it against the published SHA-256, and only then opens the installer and exits this app. Settings, lock state and merit values are kept. A proxy field (`host:port`) makes unreachable networks fail faster | Support window → *Check for updates* |
+| **My other projects** | One-click links to the author's *Warcraft Toolbox (Speed Edition)* — a version switcher and map toolbox for solo / LAN games against AI — on both GitHub and Gitee, plus *Copy intro* | Support window → *My other projects* |
+| **Hide ads** | Covers the client's promo banner, scrolling ad strip and top-right promo block; click again to restore. The panels are click-through, never appear in screenshots, and hide themselves while automation is running | Support window → *Hide ads* |
+
+![Support window](screenshots/ui-support.png)
+
+![Auto update](screenshots/ui-update.png)
 ---
 
 ## 2. Requirements

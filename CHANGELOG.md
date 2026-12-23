@@ -7,6 +7,23 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.13
+
+**中文**
+
+- 新增**自动更新**：「支持我」窗口可查看当前版本、GitHub / Gitee 两个更新源与更新代理地址；点「检查更新」先连 Gitee 再连 GitHub，发现新版本后下载安装包，比对官方 SHA-256 一致才自动打开安装包并退出本程序，设置、锁定状态与功勋值全部保留；校验不一致立即停止并提示重试。
+- 新增**我的其他作品**：一键直达作者的《魔兽工具箱火速版》（单机 / 局域网打 AI 用的版本切换与地图工具箱），GitHub / Gitee 双渠道，并可「复制介绍」。
+- 新增**一键隐藏广告**：挡住客户端首页的活动大横幅、底部滚动广告条与右上角推广块，再点一次立即恢复；遮板鼠标穿透、不进截图，自动建房运行期间自动收起，开关状态本地保存。
+- 修正隐藏广告遮板的定位基准：改为按客户端窗口实际宽度等比换算，100% / 150% 缩放下都能对准广告位。
+- 版本号升至 V1.6.13，加固构建与安装包 `魔兽争霸3AI地图助手_安装包_V1.6.13.exe` 同步产出。
+
+**English**
+
+- Added **auto update**: the Support window shows the current version, direct links to both update sources and an update-proxy field. *Check for updates* asks Gitee first, then GitHub; a newer build is downloaded, verified against the published SHA-256, and only then the installer is opened and this app exits — settings, lock state and merit values are kept. A checksum mismatch stops the update and asks you to retry.
+- Added **My other projects**: one-click links to the author's *Warcraft Toolbox (Speed Edition)* on GitHub and Gitee, plus *Copy intro*.
+- Added **Hide ads**: covers the client's promo banner, scrolling ad strip and top-right promo block, and restores them with one click. Panels are click-through, never appear in screenshots, hide themselves while automation runs, and the setting is stored locally.
+- Fixed how the ad panels are positioned: they now scale with the client window width, so they line up at both 100% and 150% display scaling.
+- Version bumped to V1.6.13; the hardened build and the installer `魔兽争霸3AI地图助手_安装包_V1.6.13.exe` are produced together.
 ## V1.6.12
 
 **中文**
