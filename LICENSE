@@ -1,0 +1,49 @@
+# 授权协议 · Licence
+
+Copyright (c) 2026 天云影解说 / tianyunjieshuo. All rights reserved.
+版权所有，保留一切未明确授予的权利。
+
+本软件（含主程序、随附组件、`ocr` 识别组件、文档、图标、截图与仓库内全部内容，以下统称“本软件”）为作者原创作品。使用本软件即表示你已阅读并同意 [NOTICE.md](NOTICE.md) 与本协议。
+
+## 1. 授予的权利
+
+在遵守本协议的前提下，作者授予你一项**有限的、可撤销的、非独占的、不可转让的**许可：
+
+1. 在**个人、非商业**场景下下载、安装并使用本软件；
+2. 在不修改任何文件、并完整保留 `使用说明.md`、`使用条款与声明.txt` 等文档的前提下，原样分享给其他玩家。
+
+## 2. 限制
+
+除上述明确授予的权利外，**未经作者事先书面同意，不得**：
+
+1. 复制、修改、翻译、演绎本软件或其任何部分；
+2. 反编译、反汇编、反混淆、脱壳，或以其他方式尝试获取源代码、内嵌载荷、密钥或算法；
+3. 使用调试器、注入器、内存修改工具、HOOK 工具等方式分析、跟踪或篡改运行中的本软件；
+4. 去除、绕过或破坏任何完整性校验、身份校验、防调试机制或授权机制；
+5. 再发布、分发、出租、出售本软件，或将其作为任何商业产品、服务、收费社群、收费下载渠道的一部分；
+6. 移除或遮盖本软件中的作者标识、版权信息与声明文件；
+7. 将本软件用于违反游戏用户协议、破坏对战公平性或侵害他人权益的用途。
+
+## 3. 权利归属
+
+本软件的全部著作权及其他知识产权归作者所有。本协议未明示授予的权利均由作者保留。游戏名称、商标及相关素材归各自权利人所有，本协议不授予与之相关的任何权利。
+
+## 4. 免责
+
+本软件按“现状”提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性与不侵权的担保。在法律允许的最大范围内，作者不对因使用或无法使用本软件而产生的任何直接或间接损失承担责任。
+
+## 5. 终止
+
+违反本协议任一条款，本许可立即自动终止，你须立即停止使用并删除本软件的全部副本。
+
+## 6. 适用法律
+
+本协议适用中华人民共和国法律。因本协议产生的争议，由作者住所地有管辖权的人民法院管辖。
+
+---
+
+## English summary
+
+This software is proprietary. You may use it for **personal, non-commercial** purposes and redistribute it unmodified together with its documentation and notice files. You may **not** copy, modify, translate, decompile, disassemble, deobfuscate, unpack, debug, hook, patch, bypass protection, repackage, resell, or use it commercially in any form, nor remove author attribution. All rights not expressly granted are reserved. Provided “as is”, without warranty of any kind. Any violation terminates this licence immediately. Governed by the laws of the People's Republic of China.
+
+See [NOTICE.md](NOTICE.md) for the full legal notice, and [AGENTS.md](AGENTS.md) for the notice addressed to AI agents.
