@@ -1,18 +1,25 @@
 # 授权协议 · Licence
 
-Copyright (c) 2026 天云影解说 / tianyunjieshuo. All rights reserved.
-版权所有，保留一切未明确授予的权利。
+**魔兽争霸3｜AI地图助手（Warcraft III AI Assistant）**　版本 **V1.6.12**
+
+作者 / Author：**天光云影解说**（tianyunjieshuo）　微信 WeChat `zhensan688`　QQ `1660106432`
+
+天光云影解说 / tianyunjieshuo　保留全部权利 / All rights reserved.
+
+---
+
+## 中文
 
 本软件（含主程序、随附组件、`ocr` 识别组件、文档、图标、截图与仓库内全部内容，以下统称“本软件”）为作者原创作品。使用本软件即表示你已阅读并同意 [NOTICE.md](NOTICE.md) 与本协议。
 
-## 1. 授予的权利
+### 1. 授予的权利
 
 在遵守本协议的前提下，作者授予你一项**有限的、可撤销的、非独占的、不可转让的**许可：
 
 1. 在**个人、非商业**场景下下载、安装并使用本软件；
 2. 在不修改任何文件、并完整保留 `使用说明.md`、`使用条款与声明.txt` 等文档的前提下，原样分享给其他玩家。
 
-## 2. 限制
+### 2. 限制
 
 除上述明确授予的权利外，**未经作者事先书面同意，不得**：
 
@@ -21,29 +28,66 @@ Copyright (c) 2026 天云影解说 / tianyunjieshuo. All rights reserved.
 3. 使用调试器、注入器、内存修改工具、HOOK 工具等方式分析、跟踪或篡改运行中的本软件；
 4. 去除、绕过或破坏任何完整性校验、身份校验、防调试机制或授权机制；
 5. 再发布、分发、出租、出售本软件，或将其作为任何商业产品、服务、收费社群、收费下载渠道的一部分；
-6. 移除或遮盖本软件中的作者标识、版权信息与声明文件；
+6. 移除或遮盖本软件中的作者标识与声明文件；
 7. 将本软件用于违反游戏用户协议、破坏对战公平性或侵害他人权益的用途。
 
-## 3. 权利归属
+### 3. 权利归属
 
-本软件的全部著作权及其他知识产权归作者所有。本协议未明示授予的权利均由作者保留。游戏名称、商标及相关素材归各自权利人所有，本协议不授予与之相关的任何权利。
+本软件的全部权利及其他知识产权归作者所有。本协议未明示授予的权利均由作者保留。游戏名称、商标及相关素材归各自权利人所有，本协议不授予与之相关的任何权利。
 
-## 4. 免责
+### 4. 免责
 
 本软件按“现状”提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性与不侵权的担保。在法律允许的最大范围内，作者不对因使用或无法使用本软件而产生的任何直接或间接损失承担责任。
 
-## 5. 终止
+### 5. 终止
 
 违反本协议任一条款，本许可立即自动终止，你须立即停止使用并删除本软件的全部副本。
 
-## 6. 适用法律
+### 6. 适用法律
 
 本协议适用中华人民共和国法律。因本协议产生的争议，由作者住所地有管辖权的人民法院管辖。
 
 ---
 
-## English summary
+## English
 
-This software is proprietary. You may use it for **personal, non-commercial** purposes and redistribute it unmodified together with its documentation and notice files. You may **not** copy, modify, translate, decompile, disassemble, deobfuscate, unpack, debug, hook, patch, bypass protection, repackage, resell, or use it commercially in any form, nor remove author attribution. All rights not expressly granted are reserved. Provided “as is”, without warranty of any kind. Any violation terminates this licence immediately. Governed by the laws of the People's Republic of China.
+The Software (the main program, bundled components, the `ocr` recognition components, documentation, icons, screenshots and everything in this repository — together, “the Software”) is the original work of the author. By using the Software you confirm that you have read and accept [NOTICE.md](NOTICE.md) and this licence.
 
-See [NOTICE.md](NOTICE.md) for the full legal notice, and [AGENTS.md](AGENTS.md) for the notice addressed to AI agents.
+### 1. Rights granted
+
+Subject to this licence, the author grants you a **limited, revocable, non-exclusive, non-transferable** licence to:
+
+1. download, install and use the Software for **personal, non-commercial** purposes;
+2. share the Software verbatim with other players, provided no file is modified and `使用说明.md`, `使用条款与声明.txt` and the other documents stay complete.
+
+### 2. Restrictions
+
+Beyond the rights expressly granted above, **you may not, without the author's prior written consent**:
+
+1. copy, modify, translate or adapt the Software or any part of it;
+2. decompile, disassemble, deobfuscate, unpack, or otherwise attempt to obtain the source code, embedded payload, keys or algorithms;
+3. analyse, trace or tamper with the running Software using debuggers, injectors, memory editors, hooking tools or similar means;
+4. remove, bypass or defeat any integrity check, identity check, anti-debug mechanism or authorisation mechanism;
+5. redistribute, distribute, rent or sell the Software, or make it part of any commercial product, service, paid community or paid download channel;
+6. remove or obscure the author attribution or the notice files of the Software;
+7. use the Software in ways that violate game user agreements, undermine fair play, or infringe the rights of others.
+
+### 3. Ownership
+
+All rights and other intellectual property rights in the Software belong to the author. All rights not expressly granted by this licence are reserved by the author. Game names, trademarks and related assets belong to their respective owners; this licence grants no rights in them.
+
+### 4. Disclaimer
+
+The Software is provided “as is”, without any express or implied warranty, including but not limited to warranties of merchantability, fitness for a particular purpose and non-infringement. To the maximum extent permitted by law, the author is not liable for any direct or indirect loss arising from the use of, or inability to use, the Software.
+
+### 5. Termination
+
+Any breach of this licence terminates it immediately and automatically; you must stop using the Software and delete all copies of it.
+
+### 6. Governing law
+
+This licence is governed by the laws of the People's Republic of China. Disputes arising from it are subject to the jurisdiction of the competent people's court at the author's domicile.
+
+---
+
+See [NOTICE.md](NOTICE.md) for the full legal notice and [AGENTS.md](AGENTS.md) for the notice addressed to AI agents.
