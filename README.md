@@ -6,7 +6,7 @@
 
 - 中文名：**魔兽争霸3｜AI地图助手**
 - 英文名：**Warcraft III AI Assistant**
-- 当前版本：**V1.6.13**（Windows 桌面端，64 位）
+- 当前版本：**V1.6.14**（Windows 桌面端，64 位）
 - 作者：天光云影解说　微信 `zhensan688`　QQ `1660106432`
 
 ![主界面](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | 渠道 | 地址 | 安装包文件 |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.13.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.13.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
 
 两个渠道是同一个文件（SHA-256 相同）。安装包一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》，安装后程序名为「魔兽争霸3｜AI地图助手」。
 
 下载后请先核对校验值（PowerShell）：
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.13.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.14.exe -Algorithm SHA256
 ```
 
 结果应与 `SHA256SUMS.txt` 中同一行一致。
@@ -33,13 +33,15 @@ Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.13.exe -Algorithm SHA256
 ---
 
 
-## 一之二、V1.6.13 新增
+## 一之二、V1.6.14 新增
 
 | 功能 | 说明 | 位置 |
 | --- | --- | --- |
-| **自动更新** | 读取 Gitee / GitHub 最新版本号，发现新版本后下载安装包，比对官方 SHA-256 一致才自动打开安装包并退出本程序；设置、锁定状态与功勋值全部保留。可填更新代理（`主机:端口`）加快连不上时的失败速度 | 「支持我」→「检查更新」 |
-| **我的其他作品** | 一键直达作者的《魔兽工具箱火速版》（单机 / 局域网打 AI 用的版本切换与地图工具箱），GitHub / Gitee 双渠道，另有「复制介绍」 | 「支持我」→「我的其他作品」 |
-| **一键隐藏广告** | 挡住客户端首页的活动大横幅、底部滚动广告条与右上角推广块；再点一次立即恢复。遮板鼠标穿透、不进截图，自动建房运行期间自动收起 | 「支持我」→「一键隐藏广告」 |
+| **自动更新（主界面）** | 主界面顶部状态条：启动 6 秒后静默检查一次；**检测到新版本只显示文字、绝不弹窗**（「检测到软件有更新，最新版本为：V1.6.14」），按钮随即变成「立即更新」，进度直接显示在这条提示上；下载完成比对官方 SHA-256，一致才自动打开安装包并退出本程序 | 主界面顶部 |
+| **更新设置** | 代理地址填在「更新设置」；代理格式示例为可选中只读框 + 「复制示例」，不用手打格式 | 主界面顶部右侧 |
+| **一键安装口令** | 整行按钮复制口令，粘给豆包 / WorkBuddy 等智能体即可自动安装《魔兽工具箱火速版》 | 「支持我」→ 作品区块 |
+| **窗口重排** | 「支持我」窗口按钮不再压住二维码；开关只写「隐藏 / 显示」；去掉平台入口区块 | 「支持我」 |
+| **设置 5 秒节流** | 本地设置文件 5 秒最多写一次，退出前强制落盘，最后一次改动不会丢 | 全局 |
 
 ![自动更新](screenshots/ui-update.png)
 

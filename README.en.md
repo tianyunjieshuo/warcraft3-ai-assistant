@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.13** (64-bit Windows desktop)
+- Version: **V1.6.14** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.13.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.13.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.13.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.14.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
@@ -33,18 +33,16 @@ The result must match the same file in `SHA256SUMS.txt`.
 ---
 
 
-## 1b. New in V1.6.13
+## 1b. New in V1.6.14
 
 | Feature | What it does | Where |
 | --- | --- | --- |
-| **Auto update** | Reads the newest tag from Gitee, then GitHub; downloads the installer, verifies it against the published SHA-256, and only then opens the installer and exits this app. Settings, lock state and merit values are kept. A proxy field (`host:port`) makes unreachable networks fail faster | Support window → *Check for updates* |
-| **My other projects** | One-click links to the author's *Warcraft Toolbox (Speed Edition)* — a version switcher and map toolbox for solo / LAN games against AI — on both GitHub and Gitee, plus *Copy intro* | Support window → *My other projects* |
-| **Hide ads** | Covers the client's promo banner, scrolling ad strip and top-right promo block; click again to restore. The panels are click-through, never appear in screenshots, and hide themselves while automation is running | Support window → *Hide ads* |
+| **Auto update on the main window** | A status bar at the top checks quietly six seconds after start-up. When a newer build exists it **shows text only — never a popup** (“An update is available. Latest version: V1.6.14”), the button becomes *Update now*, and the download progress appears in the same bar. The file is verified against the published SHA-256 before the installer opens and the app exits. | Top of the main window |
+| **Update settings** | Enter the proxy in *Update settings*; the format example is a selectable, read-only field with a *Copy example* button. | Right side of the top bar |
+| **One-click AI install** | A full-width button copies a prompt that any AI agent can use to install the *Warcraft Toolbox (Speed Edition)*. | Support window → second project |
+| **Support window rebuilt** | Copy buttons no longer overlap the QR codes; the toggle reads just *Hide / Show*; the platform-entrance block was removed. | Support window |
+| **Settings throttled to 5 s** | The settings file is written at most once every five seconds and flushed on exit, so the last change is never lost. | Global |
 
-![Support window](screenshots/ui-support.png)
-
-![Auto update](screenshots/ui-update.png)
----
 
 ## 2. Requirements
 

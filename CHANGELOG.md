@@ -7,6 +7,23 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.14
+
+**中文**
+
+- 自动更新搬到主界面顶部状态条：启动 6 秒后静默检查；检测到新版本只显示文字、不弹窗（「检测到软件有更新，最新版本为：V1.6.x」），按钮变成「立即更新」，进度显示在同一条提示上；下载完成比对 SHA-256 一致才打开安装包并退出。
+- 「支持我」窗口重排：复制按钮与二维码不再互相压住；开关只写「隐藏 / 显示」；去掉平台入口区块；作品区块说明与按钮改写，并新增一键安装口令（复制给豆包 / WorkBuddy 等智能体自动安装）。
+- 更新设置：代理格式示例改为可选中只读框 + 「复制示例」。
+- 设置保存节流：5 秒最多写一次，退出前强制落盘。
+- 版本号升至 V1.6.14，加固构建与安装包 `魔兽争霸3AI地图助手_安装包_V1.6.14.exe` 同步产出。
+
+**English**
+
+- Auto-update moved to a status bar at the top of the main window: a quiet check six seconds after start-up, a text-only notice when a newer build exists (no popup), the button turning into *Update now*, progress shown in the same bar, and SHA-256 verification before the installer opens and the app exits.
+- Support window rebuilt: copy buttons no longer overlap the QR codes, the toggle reads just *Hide / Show*, the platform-entrance block was removed, the second-project text and buttons were rewritten, and a one-click AI install prompt was added.
+- Update settings: the proxy example is now a selectable, read-only field with a *Copy example* button.
+- Settings are written at most once every five seconds and flushed on exit.
+- Version bumped to V1.6.14 with a matching hardened installer `魔兽争霸3AI地图助手_安装包_V1.6.14.exe`.
 ## V1.6.13
 
 **中文**
