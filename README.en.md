@@ -15,17 +15,17 @@
 
 ## 1. Download
 
-| Source | Link |
-| --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases |
+| Source | Link | Installer file |
+| --- | --- | --- |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.11.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.11.exe` |
 
-Use the installer (`魔兽争霸3AI地图助手_安装包_V1.6.11.exe`). It installs the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice.
+Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\魔兽争霸3AI地图助手_安装包_V1.6.11.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.11.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.

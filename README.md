@@ -15,17 +15,17 @@
 
 ## 一、下载
 
-| 渠道 | 地址 |
-| --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases |
+| 渠道 | 地址 | 安装包文件 |
+| --- | --- | --- |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.11.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.11.exe` |
 
-建议下载**安装包**（`魔兽争霸3AI地图助手_安装包_V1.6.11.exe`）：一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》。安装包与本目录 `SHA256SUMS.txt` 中的校验值一致即未被改动。
+两个渠道是同一个文件（SHA-256 相同）。安装包一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》，安装后程序名为「魔兽争霸3｜AI地图助手」。
 
-下载后请先核对文件校验值（PowerShell）：
+下载后请先核对校验值（PowerShell）：
 
 ```powershell
-Get-FileHash .\魔兽争霸3AI地图助手_安装包_V1.6.11.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.11.exe -Algorithm SHA256
 ```
 
 结果应与 `SHA256SUMS.txt` 中同一行一致。
