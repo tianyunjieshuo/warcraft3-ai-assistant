@@ -7,6 +7,17 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.16
+
+**中文**
+
+- 新增单开限制：同一台电脑同一登录会话只允许运行一个窗口；重复打开不会开第二个，而是把已在运行的窗口还原并切到前台（避免两个实例抢同一套快捷键、抢同一个客户端窗口）。
+- 版本号升至 V1.6.16，加固构建与安装包 `魔兽争霸3AI地图助手_安装包_V1.6.16.exe` 同步产出。
+
+**English**
+
+- Single instance: one Windows logon session runs one copy only; launching again restores and foregrounds the running window instead of starting a second one.
+- Version bumped to V1.6.16 with a matching hardened installer.
 ## V1.6.15
 
 **中文**
