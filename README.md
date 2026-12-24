@@ -6,7 +6,7 @@
 
 - 中文名：**魔兽争霸3｜AI地图助手**
 - 英文名：**Warcraft III AI Assistant**
-- 当前版本：**V1.6.14**（Windows 桌面端，64 位）
+- 当前版本：**V1.6.15**（Windows 桌面端，64 位）
 - 作者：天光云影解说　微信 `zhensan688`　QQ `1660106432`
 
 ![主界面](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | 渠道 | 地址 | 安装包文件 |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.15.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.15.exe` |
 
 两个渠道是同一个文件（SHA-256 相同）。安装包一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》，安装后程序名为「魔兽争霸3｜AI地图助手」。
 
 下载后请先核对校验值（PowerShell）：
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.14.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.15.exe -Algorithm SHA256
 ```
 
 结果应与 `SHA256SUMS.txt` 中同一行一致。
@@ -33,12 +33,12 @@ Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.14.exe -Algorithm SHA256
 ---
 
 
-## 一之二、V1.6.14 新增
+## 一之二、V1.6.15 新增
 
 | 功能 | 说明 | 位置 |
 | --- | --- | --- |
-| **自动更新（主界面）** | 主界面顶部状态条：启动 6 秒后静默检查一次；**检测到新版本只显示文字、绝不弹窗**（「检测到软件有更新，最新版本为：V1.6.14」），按钮随即变成「立即更新」，进度直接显示在这条提示上；下载完成比对官方 SHA-256，一致才自动打开安装包并退出本程序 | 主界面顶部 |
-| **更新设置** | 代理地址填在「更新设置」；代理格式示例为可选中只读框 + 「复制示例」，不用手打格式 | 主界面顶部右侧 |
+| **自动更新（主界面）** | 主界面顶部状态条：启动 6 秒后静默检查一次；**检测到新版本只显示文字、绝不弹窗**（「检测到软件有更新，最新版本为：V1.6.x」），按钮随即变成「立即更新」，进度直接显示在这条提示上；下载完成比对官方 SHA-256，一致才自动打开安装包并退出本程序 | 主界面顶部 |
+| **更新设置** | 代理地址填在「更新设置」；代理格式示例为可选中只读框 + 「复制示例」；提示语只说明“设置与锁定状态都保留” | 主界面顶部右侧 |
 | **一键安装口令** | 整行按钮复制口令，粘给豆包 / WorkBuddy 等智能体即可自动安装《魔兽工具箱火速版》 | 「支持我」→ 作品区块 |
 | **窗口重排** | 「支持我」窗口按钮不再压住二维码；开关只写「隐藏 / 显示」；去掉平台入口区块 | 「支持我」 |
 | **设置 5 秒节流** | 本地设置文件 5 秒最多写一次，退出前强制落盘，最后一次改动不会丢 | 全局 |
@@ -97,9 +97,9 @@ Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.14.exe -Algorithm SHA256
 | 魔兽RPG-DOTA | 10 层（近卫 5 + 天灾 5） | 16 张带 AI 地图 |
 | War3-魔兽对战 | 按地图人数（2~12 层） | 31 张图，含 12 人混战 |
 
-完整细节（每个按钮、每类提示、每种失败原因、全部更新记录）见 **[docs/使用说明-中文.md](docs/使用说明-中文.md)**。
+完整更新记录见 **[CHANGELOG.md](CHANGELOG.md)**；详细使用说明随安装包一起安装到程序目录（`使用说明.md` / `使用说明-EN.md`）。
 
-English users: see **[README.en.md](README.en.md)** and **[docs/USER-GUIDE-EN.md](docs/USER-GUIDE-EN.md)**.
+English users: see **[README.en.md](README.en.md)**; the full guide ships with the installer (`使用说明-EN.md`).
 
 ---
 

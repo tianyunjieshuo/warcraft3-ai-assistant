@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.14** (64-bit Windows desktop)
+- Version: **V1.6.15** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.14.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.15.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.15.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.14.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.15.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
@@ -33,7 +33,7 @@ The result must match the same file in `SHA256SUMS.txt`.
 ---
 
 
-## 1b. New in V1.6.14
+## 1b. New in V1.6.15
 
 | Feature | What it does | Where |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ Categories and floor counts:
 | 魔兽RPG-DOTA | 10 (5 + 5) | 16 maps with AI |
 | War3-魔兽对战 (melee / practice) | per map, 2–12 | 31 maps, including 12-player FFA |
 
-Full details (every button, message and failure reason, plus the complete changelog) are in **[docs/USER-GUIDE-EN.md](docs/USER-GUIDE-EN.md)**. 中文详细说明见 **[docs/使用说明-中文.md](docs/使用说明-中文.md)**.
+The complete changelog is in **[CHANGELOG.md](CHANGELOG.md)**; the full user guide ships with the installer (`使用说明-EN.md`).
 
 ---
 

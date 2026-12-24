@@ -3,10 +3,21 @@
 本文件记录「魔兽争霸3｜AI地图助手（Warcraft III AI Assistant）」的版本变更，每条均为中英对照。
 This file records the changes of Warcraft III AI Assistant; every entry is given in both Chinese and English.
 
-详细使用说明见 [docs/使用说明-中文.md](docs/使用说明-中文.md) 与 [docs/USER-GUIDE-EN.md](docs/USER-GUIDE-EN.md)。
+详细使用说明随安装包安装在程序目录（`使用说明.md` / `使用说明-EN.md`）。
 
 ---
 
+## V1.6.15
+
+**中文**
+
+- 更新设置里的提示语精简：只写“下载完成后自动打开安装包并退出本程序，设置与锁定状态都保留。”
+- 仓库不再随附独立的详细使用说明文档，详细说明只随安装包安装到程序目录。
+
+**English**
+
+- The tip in *Update settings* now reads “After the download the installer opens and this app exits; settings and lock state are kept.”
+- The repository no longer carries the standalone full user guide; the guide ships with the installer only.
 ## V1.6.14
 
 **中文**
