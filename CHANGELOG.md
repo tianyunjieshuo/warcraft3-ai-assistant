@@ -7,6 +7,19 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.17
+
+**中文**
+
+- 「支持我」窗口的「隐藏」现在真的把联系方式收干净：微信号、QQ 号、两个复制按钮、提示里带 QQ 的那句、两个二维码与图注、底部带微信号的一句，全部隐藏；主界面顶部横幅只剩“by 天光云影解说”。
+- 隐藏时窗口同步收短，下方内容整体上移，不留大片空白；点「显示」原样还原，状态本地保存。
+- 版本号升至 V1.6.17，加固构建与安装包 `魔兽争霸3AI地图助手_安装包_V1.6.17.exe` 同步产出。
+
+**English**
+
+- *Hide* in the Support window now really removes the contact details: WeChat ID, QQ number, both copy buttons, the QQ note line, both QR codes with captions and the closing line carrying the WeChat ID; the main banner keeps only *by 天光云影解说*.
+- The window shrinks while hidden so no blank space is left, and *Show* restores the original layout; the state is saved locally.
+- Version bumped to V1.6.17 with a matching hardened installer.
 ## V1.6.16
 
 **中文**

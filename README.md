@@ -6,7 +6,7 @@
 
 - 中文名：**魔兽争霸3｜AI地图助手**
 - 英文名：**Warcraft III AI Assistant**
-- 当前版本：**V1.6.16**（Windows 桌面端，64 位）
+- 当前版本：**V1.6.17**（Windows 桌面端，64 位）
 - 作者：天光云影解说　微信 `zhensan688`　QQ `1660106432`
 
 ![主界面](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | 渠道 | 地址 | 安装包文件 |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.16.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.16.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.17.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.17.exe` |
 
 两个渠道是同一个文件（SHA-256 相同）。安装包一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》，安装后程序名为「魔兽争霸3｜AI地图助手」。
 
 下载后请先核对校验值（PowerShell）：
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.16.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.17.exe -Algorithm SHA256
 ```
 
 结果应与 `SHA256SUMS.txt` 中同一行一致。
@@ -33,10 +33,11 @@ Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.16.exe -Algorithm SHA256
 ---
 
 
-## 一之二、V1.6.16 新增
+## 一之二、V1.6.17 新增
 
 | 功能 | 说明 | 位置 |
 | --- | --- | --- |
+| **隐藏 = 连联系方式一起收** | 「支持我」窗口点「隐藏」，微信号、QQ 号、两个复制按钮、带 QQ 的提示行、两个二维码与图注、底部那句带微信号的话全部收起，主界面横幅只留“by 天光云影解说”，窗口同步收短；点「显示」原样还原 |
 | **只允许单开** | 同一台电脑同一登录会话只能运行一个窗口；重复打开不会开第二个，而是把已在运行的窗口还原并切到前台，避免两个实例抢同一套快捷键和同一个客户端窗口 |
 | **自动更新（主界面）** | 主界面顶部状态条：启动 6 秒后静默检查一次；**检测到新版本只显示文字、绝不弹窗**（「检测到软件有更新，最新版本为：V1.6.x」），按钮随即变成「立即更新」，进度直接显示在这条提示上；下载完成比对官方 SHA-256，一致才自动打开安装包并退出本程序 | 主界面顶部 |
 | **更新设置** | 代理地址填在「更新设置」；代理格式示例为可选中只读框 + 「复制示例」；提示语只说明“设置与锁定状态都保留” | 主界面顶部右侧 |
