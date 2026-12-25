@@ -7,6 +7,21 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.19
+
+**中文**
+
+- 修复用户反馈的“软件运行后屏幕上多一圈发黑”：原因是「隐藏」的遮挡块按整个窗口（含边框）摆放、且固定用深底色。
+- 遮挡块改为只落在客户端内容区，并往里缩 1 像素，不会压到窗口边缘。
+- 遮挡块底色改为实时取自周围背景，盖在空背景上几乎看不出来。
+- 客户端不在前台（用户切到别的程序）时遮挡块自动收起，不再浮在别人的窗口上。
+
+**English**
+
+- Fixed the “dark band appears on screen while the program runs” report: the cover blocks used by *Hide* were laid out against the whole window including its frame and always painted in a fixed dark colour.
+- Blocks now sit strictly inside the client content area, one pixel in from every edge.
+- Their colour is taken from the surrounding background, so they blend in when the area behind them is empty.
+- They are put away automatically as soon as another program comes to the front.
 ## V1.6.18
 
 **中文**

@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.18** (64-bit Windows desktop)
+- Version: **V1.6.19** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.18.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.18.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.19.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.19.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.18.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.19.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
@@ -33,10 +33,11 @@ The result must match the same file in `SHA256SUMS.txt`.
 ---
 
 
-## 1b. New in V1.6.18
+## 1b. New in V1.6.19
 
 | Feature | What it does | Where |
 | --- | --- | --- |
+| **Hide leaves no dark frame** | The cover blocks stay inside the client content area one pixel in from every edge, take their colour from the surrounding background, and retreat as soon as another program comes to the front — no more dark band on screen. |
 | **One-tap hide on the banner** | A small *Hide* / *Show* pill sits right after the QQ number on the banner: *Hide* removes the “WeChat zhensan688 · QQ 1660106432” segment with its labels, leaving *by 天光云影解说*; *Show* restores it. The pill stays put and never overlaps the right-hand note in any language. |
 | **Hide hides the contact details too** | *Hide* in the Support window collapses the WeChat ID, the QQ number, both copy buttons, the QQ note line, both QR codes and captions and the closing line with the WeChat ID; the main banner keeps only *by 天光云影解说* and the window shrinks. *Show* restores everything. |
 | **Single instance** | One Windows logon session runs one copy only; opening it again restores and foregrounds the running window instead of starting a second one, so two instances never fight over the same hotkeys or the same client window. |
