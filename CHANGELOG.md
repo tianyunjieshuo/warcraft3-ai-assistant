@@ -7,6 +7,21 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.18
+
+**中文**
+
+- 主界面顶部第二行号码右侧新增「隐藏 / 显示」小按钮，同一个按钮来回切：点「隐藏」把微信 zhensan688、QQ 1660106432 连同「微信」「QQ」字样整段收起，只留“by 天光云影解说”。
+- 按钮位置固定，隐藏与显示两种状态都在同一处；简体、繁體、English 三种语言都不会压到右侧那行说明。
+- 隐藏状态本地保存，下次启动保持上次选择；与「支持我」窗口里的「隐藏」共用同一个开关。
+- 版本号升至 V1.6.18，加固构建与安装包 `魔兽争霸3AI地图助手_安装包_V1.6.18.exe` 同步产出。
+
+**English**
+
+- Added a small *Hide* / *Show* pill on the second line of the main banner, right after the QQ number. *Hide* removes the whole “WeChat zhensan688 · QQ 1660106432” segment together with its labels, leaving only *by 天光云影解说*.
+- The pill never moves between the two states, and it is kept clear of the right-hand note in Simplified Chinese, Traditional Chinese and English.
+- The choice is saved locally and shared with the *Hide* button in the Support window.
+- Version bumped to V1.6.18 with a matching hardened installer.
 ## V1.6.17
 
 **中文**
