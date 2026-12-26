@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.23** (64-bit Windows desktop)
+- Version: **V1.6.24** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.23.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.23.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.23.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.24.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
@@ -33,22 +33,12 @@ The result must match the same file in `SHA256SUMS.txt`.
 ---
 
 
-## 1b. New in V1.6.23
+## 1b. New in V1.6.24
 
 | Feature | What it does | Where |
 | --- | --- | --- |
-| **DOTA is entered the way you actually enter it** | Left list *War3* → second-level *DOTA* → on the four-column room-type page scroll down to the bottom → open *DotA AI* → map page. The separate top-level *DotA* entry on the home list is not this category and is told apart by position; if the list ends without a match the tool stops and reports honestly. | RPG category: DOTA |
-| **Start Game waits and retries by itself** | If the button is greyed out (results still settling) it waits until it becomes available; after each click it waits only five seconds and clicks again if Warcraft is still not up, for up to ten minutes; a platform prompt sitting on top of the room (missing players, results settling) is dismissed first so the click is not swallowed, and the status line refreshes to *Retrying: clicked N times* on every retry. |
-| **Hide leaves no dark frame** | The cover blocks stay inside the client content area one pixel in from every edge, take their colour from the surrounding background, and retreat as soon as another program comes to the front — no more dark band on screen. |
-| **One-tap hide on the banner** | A small *Hide* / *Show* pill sits right after the QQ number on the banner: *Hide* removes the “WeChat zhensan688 · QQ 1660106432” segment with its labels, leaving *by 天光云影解说*; *Show* restores it. The pill stays put and never overlaps the right-hand note in any language. |
-| **Hide hides the contact details too** | *Hide* in the Support window collapses the WeChat ID, the QQ number, both copy buttons, the QQ note line, both QR codes and captions and the closing line with the WeChat ID; the main banner keeps only *by 天光云影解说* and the window shrinks. *Show* restores everything. |
-| **Single instance** | One Windows logon session runs one copy only; opening it again restores and foregrounds the running window instead of starting a second one, so two instances never fight over the same hotkeys or the same client window. |
-| **Auto update on the main window** | A status bar at the top checks quietly six seconds after start-up. When a newer build exists it **shows text only — never a popup** (“An update is available. Latest version: V1.6.14”), the button becomes *Update now*, and the download progress appears in the same bar. The file is verified against the published SHA-256 before the installer opens and the app exits. | Top of the main window |
-| **Update settings** | Enter the proxy in *Update settings*; the format example is a selectable, read-only field with a *Copy example* button. | Right side of the top bar |
-| **One-click AI install** | A full-width button copies a prompt that any AI agent can use to install the *Warcraft Toolbox (Speed Edition)*. | Support window → second project |
-| **Support window rebuilt** | Copy buttons no longer overlap the QR codes; the toggle reads just *Hide / Show*; the platform-entrance block was removed. | Support window |
-| **Settings throttled to 5 s** | The settings file is written at most once every five seconds and flushed on exit, so the last change is never lost. | Global |
-
+| **Room layout read is now dependable** | Before reading the floor layout, the tool makes sure the room window is not covered by another window and not off screen: it is brought to the front when covered, moved back into view when it has left the screen, and the read is retried until it completes — no more occasional “could not read the room floor layout” stop. | Room settings |
+---
 
 ## 2. Requirements
 

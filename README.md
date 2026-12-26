@@ -6,7 +6,7 @@
 
 - 中文名：**魔兽争霸3｜AI地图助手**
 - 英文名：**Warcraft III AI Assistant**
-- 当前版本：**V1.6.23**（Windows 桌面端，64 位）
+- 当前版本：**V1.6.24**（Windows 桌面端，64 位）
 - 作者：天光云影解说　微信 `zhensan688`　QQ `1660106432`
 
 ![主界面](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | 渠道 | 地址 | 安装包文件 |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.23.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.23.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
 
 两个渠道是同一个文件（SHA-256 相同）。安装包一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》，安装后程序名为「魔兽争霸3｜AI地图助手」。
 
 下载后请先核对校验值（PowerShell）：
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.23.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.24.exe -Algorithm SHA256
 ```
 
 结果应与 `SHA256SUMS.txt` 中同一行一致。
@@ -33,25 +33,13 @@ Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.23.exe -Algorithm SHA256
 ---
 
 
-## 一之二、V1.6.23 新增
+## 一之二、V1.6.24 新增
 
 | 功能 | 说明 | 位置 |
 | --- | --- | --- |
-| **DOTA 按真实走法进门** | 首页左侧点「War3」展开 → 点二级列表里的「DOTA」→ 房间类型页（四列）滚轮往下翻到底 → 看到「DotA AI」才点进去 → 地图版本页。首页里那个同名的顶层「DotA」条目不是这个类目，已按位置区分开，不会再点错；翻到底仍没有就如实停下报错 | 魔兽RPG-DOTA |
-| **「开始游戏」会自己等、自己重试** | 按钮是灰的（平台还在结算战绩）就等它变绿再点；点完只等 5 秒，魔兽没起来立刻再点，最多持续 10 分钟；点之前先关掉挡在房间上的平台提示（缺少玩家、正在结算），点击不会被提示框吃掉；状态栏每次重试都刷新为“重试中：已点 N 次” |
-| **隐藏不留黑边** | 「隐藏」的遮挡块只落在客户端内容区里并往里缩 1 像素，颜色自动贴近周围底色，客户端不在前台时自动收起——不会再出现屏幕上多一圈发黑 |
-| **横幅上一键隐藏** | 主界面第二行号码后面有个「隐藏 / 显示」小按钮：点「隐藏」，微信 zhensan688、QQ 1660106432 连「微信」「QQ」字样一起收起，只留“by 天光云影解说”；点「显示」还原，按钮位置不跳，中英繁都不压右边说明 |
-| **隐藏 = 连联系方式一起收** | 「支持我」窗口点「隐藏」，微信号、QQ 号、两个复制按钮、带 QQ 的提示行、两个二维码与图注、底部那句带微信号的话全部收起，主界面横幅只留“by 天光云影解说”，窗口同步收短；点「显示」原样还原 |
-| **只允许单开** | 同一台电脑同一登录会话只能运行一个窗口；重复打开不会开第二个，而是把已在运行的窗口还原并切到前台，避免两个实例抢同一套快捷键和同一个客户端窗口 |
-| **自动更新（主界面）** | 主界面顶部状态条：启动 6 秒后静默检查一次；**检测到新版本只显示文字、绝不弹窗**（「检测到软件有更新，最新版本为：V1.6.x」），按钮随即变成「立即更新」，进度直接显示在这条提示上；下载完成比对官方 SHA-256，一致才自动打开安装包并退出本程序 | 主界面顶部 |
-| **更新设置** | 代理地址填在「更新设置」；代理格式示例为可选中只读框 + 「复制示例」；提示语只说明“设置与锁定状态都保留” | 主界面顶部右侧 |
-| **一键安装口令** | 整行按钮复制口令，粘给豆包 / WorkBuddy 等智能体即可自动安装《魔兽工具箱火速版》 | 「支持我」→ 作品区块 |
-| **窗口重排** | 「支持我」窗口按钮不再压住二维码；开关只写「隐藏 / 显示」；去掉平台入口区块 | 「支持我」 |
-| **设置 5 秒节流** | 本地设置文件 5 秒最多写一次，退出前强制落盘，最后一次改动不会丢 | 全局 |
+| **房间读取更稳** | 读房间楼层布局前，先确认房间窗口没有被别的窗口挡住、也没有跑到屏幕外面：被挡住就把它提到最前，跑出屏幕就摆回可见位置，然后持续重试直到读全，不再偶发报「未能读取房间楼层布局」停下 | 房间设置 |
 
-![自动更新](screenshots/ui-update.png)
-
-![支持我窗口](screenshots/ui-support.png)
+![主界面](screenshots/ui-main.png)
 
 ## 二、运行环境
 
