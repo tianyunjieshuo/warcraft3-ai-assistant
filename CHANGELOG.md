@@ -7,6 +7,21 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.23
+
+**中文**
+
+- DOTA 进门流程按真实走法重做：首页左侧点「War3」展开，再点二级列表里的「DOTA」，进到四列的房型页后滚轮往下翻到底，看到「DotA AI」才点进去，最后到地图版本页。
+- 首页列表里另有一个同名的顶层「DotA」条目，它不是这个类目；现在按位置关系区分，不会再点错；二级项只认紧贴 War3 表头下方的那一行。
+- 点到侧栏条目画面没变（说明其实已经在类目页里）时，立刻改为在内容区往下翻找房型入口，不再先按 Esc 绕一圈白等。
+- 真机验证：从首页一路点到建房、设置 10 层 AI、点「开始游戏」，魔兽正常启动进入选人；真三与其他类目行为不变。
+
+**English**
+
+- DOTA entry flow rebuilt around the real route: click *War3* in the left list to expand it, click *DOTA* in the second-level list, and on the four-column room-type page scroll down to the bottom until *DotA AI* is visible, then open it and land on the map-version page.
+- The home list also has a separate top-level *DotA* entry that is not this category; it is told apart by position now, and a second-level item is only accepted when it sits directly under the *War3* header.
+- When a sidebar click leaves the page unchanged (meaning the category page is already open), the tool immediately scrolls the content area to find the room-type entry instead of pressing Esc and waiting a round.
+- Verified on a real machine from the home page through room creation, ten floors of AI and *Start Game*; Warcraft launched normally. All other categories are unchanged.
 ## V1.6.22
 
 **中文**
