@@ -7,6 +7,19 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.22
+
+**中文**
+
+- 适配 DOTA 类目改版后的房间列表：平台把 DOTA 的房间类型换成多列长列表，「DotA AI」经常排在下面看不到。现在先进入大厅，再一屏一屏往下翻着找，找到「DotA AI」才点进去。
+- 翻到列表到底仍然没有「DotA AI」就如实停下报错，不会乱点；翻页查找只对 DOTA 生效，真三与其他类目的流程保持不变。
+- DOTA 全流程真机验证：进大厅 → 翻页找到「DotA AI」→ 切到 `DotA AI 6.83d 个人最终版` → 创建房间 → 设置 10 层 AI → 点击「开始游戏」→ 魔兽正常启动进入。
+
+**English**
+
+- DOTA room list after the platform redesign is supported: the platform now lists DOTA room types in a multi-column long list, so *DotA AI* often sits below the fold. The tool opens the lobby first, then scrolls the list one screen at a time until it finds *DotA AI*.
+- If the list reaches the end without a match it stops and reports honestly instead of clicking blindly. The new scrolling is enabled for DOTA only; Real San and the other categories are unchanged.
+- Verified on a real machine end to end for DOTA: lobby → scroll to *DotA AI* → switch to `DotA AI 6.83d 个人最终版` → create the room → set 10 floors of AI → click *Start Game* → Warcraft launches normally.
 ## V1.6.21
 
 **中文**

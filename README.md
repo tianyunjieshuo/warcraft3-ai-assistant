@@ -6,7 +6,7 @@
 
 - 中文名：**魔兽争霸3｜AI地图助手**
 - 英文名：**Warcraft III AI Assistant**
-- 当前版本：**V1.6.21**（Windows 桌面端，64 位）
+- 当前版本：**V1.6.22**（Windows 桌面端，64 位）
 - 作者：天光云影解说　微信 `zhensan688`　QQ `1660106432`
 
 ![主界面](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | 渠道 | 地址 | 安装包文件 |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.21.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.21.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.22.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.22.exe` |
 
 两个渠道是同一个文件（SHA-256 相同）。安装包一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》，安装后程序名为「魔兽争霸3｜AI地图助手」。
 
 下载后请先核对校验值（PowerShell）：
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.21.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.22.exe -Algorithm SHA256
 ```
 
 结果应与 `SHA256SUMS.txt` 中同一行一致。
@@ -33,10 +33,11 @@ Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.21.exe -Algorithm SHA256
 ---
 
 
-## 一之二、V1.6.21 新增
+## 一之二、V1.6.22 新增
 
 | 功能 | 说明 | 位置 |
 | --- | --- | --- |
+| **DOTA 改版后的房间列表能找到了** | 平台把 DOTA 的房间类型换成多列长列表，「DotA AI」经常排在下面看不到：现在先进大厅，再一屏一屏往下翻着找，找到「DotA AI」才点进去；翻到底还没有就如实停下报错。翻页查找只对 DOTA 生效，真三与其他类目流程不变 | 魔兽RPG-DOTA |
 | **「开始游戏」会自己等、自己重试** | 按钮是灰的（平台还在结算战绩）就等它变绿再点；点完只等 5 秒，魔兽没起来立刻再点，最多持续 10 分钟；点之前先关掉挡在房间上的平台提示（缺少玩家、正在结算），点击不会被提示框吃掉；状态栏每次重试都刷新为“重试中：已点 N 次” |
 | **隐藏不留黑边** | 「隐藏」的遮挡块只落在客户端内容区里并往里缩 1 像素，颜色自动贴近周围底色，客户端不在前台时自动收起——不会再出现屏幕上多一圈发黑 |
 | **横幅上一键隐藏** | 主界面第二行号码后面有个「隐藏 / 显示」小按钮：点「隐藏」，微信 zhensan688、QQ 1660106432 连「微信」「QQ」字样一起收起，只留“by 天光云影解说”；点「显示」还原，按钮位置不跳，中英繁都不压右边说明 |

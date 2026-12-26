@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.21** (64-bit Windows desktop)
+- Version: **V1.6.22** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.21.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.21.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.22.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.22.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.21.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.22.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
@@ -33,10 +33,11 @@ The result must match the same file in `SHA256SUMS.txt`.
 ---
 
 
-## 1b. New in V1.6.21
+## 1b. New in V1.6.22
 
 | Feature | What it does | Where |
 | --- | --- | --- |
+| **DOTA room list works after the redesign** | The platform now lists DOTA room types in a multi-column long list, so *DotA AI* often sits below the fold: the tool opens the lobby first, then scrolls the list one screen at a time until it finds *DotA AI*; if the list ends without a match it stops and reports honestly. The scrolling is enabled for DOTA only; all other categories are unchanged. | RPG category: DOTA |
 | **Start Game waits and retries by itself** | If the button is greyed out (results still settling) it waits until it becomes available; after each click it waits only five seconds and clicks again if Warcraft is still not up, for up to ten minutes; a platform prompt sitting on top of the room (missing players, results settling) is dismissed first so the click is not swallowed, and the status line refreshes to *Retrying: clicked N times* on every retry. |
 | **Hide leaves no dark frame** | The cover blocks stay inside the client content area one pixel in from every edge, take their colour from the surrounding background, and retreat as soon as another program comes to the front — no more dark band on screen. |
 | **One-tap hide on the banner** | A small *Hide* / *Show* pill sits right after the QQ number on the banner: *Hide* removes the “WeChat zhensan688 · QQ 1660106432” segment with its labels, leaving *by 天光云影解说*; *Show* restores it. The pill stays put and never overlaps the right-hand note in any language. |
