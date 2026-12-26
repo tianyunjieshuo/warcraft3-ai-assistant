@@ -7,6 +7,19 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.21
+
+**中文**
+
+- 「开始游戏」再加固：每次点完只等 5 秒，魔兽没起来立刻再点，最长持续 10 分钟，不再中途放弃。
+- 点之前先关掉挡在房间上的平台提示（缺少玩家、正在结算、请稍后等），点击不会再被提示框吃掉。
+- 状态栏每次重试刷新为“重试中：已点 N 次‘开始游戏’”，不会停在“等待 war3.exe 启动”看起来像卡住。
+
+**English**
+
+- *Start Game* hardened further: each click waits only five seconds, and if Warcraft is still not up it clicks again, for up to ten minutes.
+- Any platform prompt sitting on top of the room (missing players, results settling, please wait) is dismissed before clicking, so the click is no longer swallowed.
+- The status line refreshes to *Retrying: clicked N times* on every retry instead of sitting on *waiting for war3.exe* as if it had frozen.
 ## V1.6.20
 
 **中文**
