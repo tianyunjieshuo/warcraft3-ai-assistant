@@ -7,6 +7,19 @@ This file records the changes of Warcraft III AI Assistant; every entry is given
 
 ---
 
+## V1.6.20
+
+**中文**
+
+- 「开始游戏」按钮是灰色时（平台还在结算战绩）不再直接失败：识别到灰色就等，等它变绿立刻点。
+- 点击后 8 秒内没检测到 war3.exe，自动重新定位按钮并再点一次，最多持续 5 分钟，中途自动关掉平台弹窗。
+- 新增按钮状态识别：绿色=可点，灰色=等待；按钮变灰时用文字识别定位，不依赖按钮底色。
+
+**English**
+
+- A greyed-out *Start Game* button (platform still settling results) no longer ends in failure: the program recognises the grey state, waits, and clicks the moment it turns available.
+- If war3.exe is not detected within eight seconds of a click, it locates the button again and clicks once more, for up to five minutes, dismissing platform pop-ups on the way.
+- New button-state check: green means clickable, grey means wait; while grey, the button is located by its text, independent of its fill colour.
 ## V1.6.19
 
 **中文**
