@@ -6,7 +6,7 @@
 
 - 中文名：**魔兽争霸3｜AI地图助手**
 - 英文名：**Warcraft III AI Assistant**
-- 当前版本：**V1.6.24**（Windows 桌面端，64 位）
+- 当前版本：**V1.6.25**（Windows 桌面端，64 位）
 - 作者：天光云影解说　微信 `zhensan688`　QQ `1660106432`
 
 ![主界面](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | 渠道 | 地址 | 安装包文件 |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.25.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.25.exe` |
 
 两个渠道是同一个文件（SHA-256 相同）。安装包一次装好主程序、随附组件、识别组件（`ocr` 目录）、使用说明与《使用条款与声明》，安装后程序名为「魔兽争霸3｜AI地图助手」。
 
 下载后请先核对校验值（PowerShell）：
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.24.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.25.exe -Algorithm SHA256
 ```
 
 结果应与 `SHA256SUMS.txt` 中同一行一致。
@@ -33,12 +33,12 @@ Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.24.exe -Algorithm SHA256
 ---
 
 
-## 一之二、V1.6.24 新增
+## 一之二、V1.6.25 新增
 
 | 功能 | 说明 | 位置 |
 | --- | --- | --- |
-| **房间读取更稳** | 读房间楼层布局前，先确认房间窗口没有被别的窗口挡住、也没有跑到屏幕外面：被挡住就把它提到最前，跑出屏幕就摆回可见位置，然后持续重试直到读全，不再偶发报「未能读取房间楼层布局」停下 | 房间设置 |
-
+| **窗口置顶** | 主界面顶部新增「窗口置顶」勾选框：勾上之后本软件窗口始终显示在最前面，再点一下取消。这个选择会记住，下次打开还是上次那样 | 顶部状态条 |
+| **游戏指令更可靠** | 以前固定等 15 秒就发指令，地图加载慢时指令打在载入画面上就丢了；现在等到魔兽真的能接受打字才发，最多等 3 分钟，等不到就如实提示“指令没有发出去” | 开始游戏之后 |
 ![主界面](screenshots/ui-main.png)
 
 ## 二、运行环境

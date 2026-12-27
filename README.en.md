@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.24** (64-bit Windows desktop)
+- Version: **V1.6.25** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.24.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.25.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.25.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.24.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.25.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
@@ -33,11 +33,12 @@ The result must match the same file in `SHA256SUMS.txt`.
 ---
 
 
-## 1b. New in V1.6.24
+## 1b. New in V1.6.25
 
 | Feature | What it does | Where |
 | --- | --- | --- |
-| **Room layout read is now dependable** | Before reading the floor layout, the tool makes sure the room window is not covered by another window and not off screen: it is brought to the front when covered, moved back into view when it has left the screen, and the read is retried until it completes — no more occasional “could not read the room floor layout” stop. | Room settings |
+| **Always on top** | A new *On top* checkbox at the top of the main window keeps the app above other windows; clear it to turn the option off. The choice is remembered between runs. | Top status bar |
+| **More reliable commands** | The commands used to be sent after a fixed 15-second wait, so a slow map load swallowed them; the tool now waits until the game really accepts chat input and sends then, for up to three minutes, and says so when it never gets there. | After Start Game |
 ---
 
 ## 2. Requirements

@@ -7,14 +7,16 @@ This file records the changes of the current build only; every entry is given in
 
 ---
 
-## V1.6.24
+## V1.6.25
 
 **中文**
 
-- 房间读取更稳：读房间楼层布局之前，先确认房间窗口没有被别的窗口挡住、也没有跑到屏幕外面。被挡住就把它提到最前，跑出屏幕就摆回可见位置，然后继续重试，直到把楼层读全，不再偶发停在「未能读取房间楼层布局」。
-- 读取期间如果你的界面被收起来了，读完会自动还原。
+- 新增「窗口置顶」：主界面顶部多了一个勾选框，勾上之后本软件窗口始终显示在最前面，再点一下取消；这个选择会记住，下次打开还是上次那样。
+- 游戏指令更可靠：以前是固定等 15 秒就发指令，地图加载慢的时候指令打在载入画面上就丢了。现在改成等到魔兽真的能接受打字（聊天输入框出现）才发，最多等 3 分钟；实在等不到会如实提示“指令没有发出去”，不会假装发过。
+- 真机验证：DOTA AI 6.83d 个人最终版，指令 `-ar` 已正确生效（开局全员随机选择英雄）。
 
 **English**
 
-- More dependable room reading: before the floor layout is read, the tool makes sure the room window is not covered by another window and is fully on screen. If it is covered it is brought to the front; if it has left the screen it is moved back into view; the read is then retried until every floor is captured, so it no longer stops at “could not read the room floor layout”.
-- If your own window had to be put aside during the read, it is restored automatically afterwards.
+- New *On top* option: a checkbox at the top of the main window keeps the app above other windows; clear it to turn the option off. The choice is remembered between runs.
+- More reliable commands: they used to be sent after a fixed 15-second wait, so a slow map load swallowed them. The tool now waits until the game really accepts chat input (its chat box appears) and sends then, for up to three minutes; if it never gets there it says so instead of pretending the commands were sent.
+- Verified on a real machine with DOTA AI 6.83d (personal final build): `-ar` took effect and every player was given a random hero.
