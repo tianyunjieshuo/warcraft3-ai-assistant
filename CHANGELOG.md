@@ -7,16 +7,14 @@ This file records the changes of the current build only; every entry is given in
 
 ---
 
-## V1.6.25
+## V1.6.26
 
 **中文**
 
-- 新增「窗口置顶」：主界面顶部多了一个勾选框，勾上之后本软件窗口始终显示在最前面，再点一下取消；这个选择会记住，下次打开还是上次那样。
-- 游戏指令更可靠：以前是固定等 15 秒就发指令，地图加载慢的时候指令打在载入画面上就丢了。现在改成等到魔兽真的能接受打字（聊天输入框出现）才发，最多等 3 分钟；实在等不到会如实提示“指令没有发出去”，不会假装发过。
-- 真机验证：DOTA AI 6.83d 个人最终版，指令 `-ar` 已正确生效（开局全员随机选择英雄）。
+- 「窗口置顶」改成图钉：顶部条上的勾选框换成一个图钉按钮。点一下钉住，本软件窗口就始终显示在最前面；再点一下取消。钉住时图钉变蓝、底下带一块浅色底，状态一眼可见；鼠标停上去有说明。这个选择会记住，下次打开还是上次那样。
+- 真机验证：点一次钉住立即生效（窗口置顶标志随之打开），重启后仍是钉住，再点一次恢复正常；界面复查无控件被截断。
 
 **English**
 
-- New *On top* option: a checkbox at the top of the main window keeps the app above other windows; clear it to turn the option off. The choice is remembered between runs.
-- More reliable commands: they used to be sent after a fixed 15-second wait, so a slow map load swallowed them. The tool now waits until the game really accepts chat input (its chat box appears) and sends then, for up to three minutes; if it never gets there it says so instead of pretending the commands were sent.
-- Verified on a real machine with DOTA AI 6.83d (personal final build): `-ar` took effect and every player was given a random hero.
+- The always-on-top option is now a pushpin: the checkbox in the top bar became a small pin. Click it to keep this window above all others, click again to release. While pinned the pin turns blue on a light pill so the state is obvious; hover for a hint. The choice is remembered between runs.
+- Verified on a real machine: one click pins immediately, still pinned after a restart, one more click releases; no control is clipped in the top bar.

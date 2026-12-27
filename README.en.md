@@ -6,7 +6,7 @@
 
 - English name: **Warcraft III AI Assistant**
 - Chinese name: **魔兽争霸3｜AI地图助手**
-- Version: **V1.6.25** (64-bit Windows desktop)
+- Version: **V1.6.26** (64-bit Windows desktop)
 - Author: 天光云影解说 (tianyunjieshuo) — WeChat `zhensan688`, QQ `1660106432`
 
 ![Main window](screenshots/ui-main.png)
@@ -17,15 +17,15 @@
 
 | Source | Link | Installer file |
 | --- | --- | --- |
-| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.25.exe` |
-| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.25.exe` |
+| GitHub Releases | https://github.com/tianyunjieshuo/warcraft3-ai-assistant/releases/latest | `WarcraftIII-AI-Assistant_Setup_V1.6.26.exe` |
+| Gitee Releases | https://gitee.com/tianyunjieshuo/warcraft3-ai-assistant/releases | `WarcraftIII-AI-Assistant_Setup_V1.6.26.exe` |
 
 Both channels serve the same file (identical SHA-256). The installer contains the main program, the boot component, the recognition component (`ocr` folder), the user guide and the licence notice. After installation the program appears as 「魔兽争霸3｜AI地图助手」.
 
 Verify the download before running it (PowerShell):
 
 ```powershell
-Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.25.exe -Algorithm SHA256
+Get-FileHash .\WarcraftIII-AI-Assistant_Setup_V1.6.26.exe -Algorithm SHA256
 ```
 
 The result must match the same file in `SHA256SUMS.txt`.
@@ -33,12 +33,11 @@ The result must match the same file in `SHA256SUMS.txt`.
 ---
 
 
-## 1b. New in V1.6.25
+## 1b. New in V1.6.26
 
 | Feature | What it does | Where |
 | --- | --- | --- |
-| **Always on top** | A new *On top* checkbox at the top of the main window keeps the app above other windows; clear it to turn the option off. The choice is remembered between runs. | Top status bar |
-| **More reliable commands** | The commands used to be sent after a fixed 15-second wait, so a slow map load swallowed them; the tool now waits until the game really accepts chat input and sends then, for up to three minutes, and says so when it never gets there. | After Start Game |
+| **Always on top, as a pin** | The top bar now carries a small pushpin. Click it to keep this window above all others; click again to release. While pinned the pin turns blue on a light pill, so the state is obvious; hover for a hint. The choice is remembered between runs. | Top status bar |
 ---
 
 ## 2. Requirements
